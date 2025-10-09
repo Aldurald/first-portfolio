@@ -293,4 +293,81 @@ footer{
     height: 200px;
     background-color: #4a5060;
     box-shadow: rgba(50, 50, 93, 0.25) 0px 30px 60px -12px inset, rgba(0, 0, 0, 0.3) 0px 18px 36px -18px inset;
+
 }
+
+
+/* ESTILOS PÁGINA DE MANTENIMIENTO */
+
+.temp-body{
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh; /* Asegura que el body ocupe todo el alto de la vista */
+    justify-content: space-between; /* Empuja el footer hacia abajo */
+}
+
+.temp-main{
+    flex-grow: 1; /* Permite que el main ocupe el espacio restante */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.maintenance-section{
+    background-color: #ffffff;
+    width: 90%;
+    max-width: 600px;
+    padding: 50px 30px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: rgba(0, 0, 0, 0.25) 0px 14px 28px, rgba(0, 0, 0, 0.22) 0px 10px 10px;
+    margin: 20px;
+}
+
+.temp-h1{
+    /* Adaptado de h1 y h2 para un título llamativo */
+    font-family: Montserrat, sans-serif;
+    font-size: 2.5em; 
+    font-weight: 800;
+    color: #4a5060; /* Color principal de enlaces y encabezado */
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.temp-p{
+    font-family: Arimo, sans-serif;
+    font-size: 1.1em;
+    font-weight: 500;
+    color: #34363d; /* Color de fondo ligeramente oscuro del body */
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.temp-icon{
+    font-size: 4em;
+    margin: 30px 0;
+    animation: spin 3s linear infinite; /* Animación simple para el icono */
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+.temp-contacto ul {
+    /* Reutiliza el estilo de contacto pero ajusta el margen inferior */
+    text-align: center;
+    list-style: none;
+    display: inline-flex;
+    flex-direction: row;
+    margin: 10px 0 0; 
+    padding: 0;
+    gap: 30px;
+}
+
+.temp-contacto img {
+    width: 50px; /* Tamaño de icono más apropiado */
+    height: auto;
+}
+
